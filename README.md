@@ -19,7 +19,7 @@ file:
 
 ## License
 
-The code is released into the public domain under [the Unlicense](LICENSE). Assets added later keep their own licenses, next to them.
+The code is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Assets added later keep their own licenses, next to them.
 
 ## Running it
 
